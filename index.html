@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="My Name">
+		<meta name="viewport"
+		  content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+
+        <form name="checkout-form" action="checkout.html" onsubmit="return validateForm();">
+
+            <label for="name">Name:</label>
+            <input type="text" name="user" id="user" required>
+
+            <br><br>
+
+            <label for="dairy">How many dairy would you like to purchase?</label>
+            <input type="number" name="dairy" id="dairy" required;>
+            
+
+            <br><br>
+
+            <label for="meat">How many meat would you like to purchase?</label>
+            <input type="number" name="meat" id="meat" required>
+
+            <br><br>
+
+            <label for="meat">How much money do you have for payment?</label>
+            <input type="number" name="meat" id="meat" required>
+
+
+    
+            
+            <!--<label for="previousGrade">Previous grade:</label>
+            <input type="number" name="previousGrade" id="previousGrade" min="0" max="100" required step="0.01"> 
+
+            <br><br>
+            
+
+            <label for="tentativeGrade">Tentative grade:</label>
+            <input type="number" name="tentativeGrade" id="tentativeGrade" min="0" max="100" required step="0.01"> 
+
+            <br><br>-->
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+        
+        <script src="index.js"></script>
+      </body>
+  </html>    
